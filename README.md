@@ -14,8 +14,10 @@ reg add "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon" /v DefaultU
 
 Get-AppxPackage -AllUsers Microsoft.OneDrive.Photos
 
-
 DISM /Online /Cleanup-Image /ScanHealth
+
 DISM /Online /Cleanup-Image /RestoreHealth
+
 DISM /Online /Cleanup-Image /CheckHealth
+
 sfc /scannow
